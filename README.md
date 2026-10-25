@@ -1,6 +1,6 @@
-# chayharjit.in
+## chayharjit.in
 
-Personal portfolio website for Chay Harjit.
+**Personal portfolio website for Chay Harjit.**
 
 The live site is [chayharjit.in](https://chayharjit.in/).
 
